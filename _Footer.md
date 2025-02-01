@@ -1,4 +1,5 @@
-> Wiki may not be updated frequently and not match the latest version.
-> Any text referring to key mappings is based on the default settings. You can adjust these settings in the Options Panel > Key Mappings.
-> The naming of mod features, and other related terms, are based on English. If you are using a translator, please pay attention to the difference from in-game text.
+> - Wiki may not be updated frequently and not match the latest version.
+> - Any text referring to key mappings is based on the default settings. You can adjust these settings in the _Options Panel > Key Mappings_.
+> - The naming of mod features, and other related terms, are based on English. If you are using a translator, please pay attention to the difference from in-game text.
+
 [[https://github.com/will258012/FPSCamera-Continued/blob/main/images/banner.png|alt=Banner]]

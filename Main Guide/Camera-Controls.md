@@ -1,6 +1,6 @@
 # General
-Press `~` to enable [[Free-Camera|Camera Mode#Free-Camera Mode]] mode.
-Press `~` or `ESC` to disable camera in any mode.
+- Press `~` to enable [[Free-Camera|Camera Mode#Free-Camera Mode]] mode.
+- Press `~` or `ESC` to disable camera in any mode.
 
 # Camera Controls
 ## Movement
@@ -22,12 +22,13 @@ Use **scroll wheel** to zoom in/out.
 Press `-` or click the **middle mouse button** to reset the camera to its [default setting](#camera-defaults).
 
 ## Camera Defaults
-### [[Free-Camera|Camera-Mode#Free-Camera-Mode]]
+### [[Free-Camera Mode|Camera-Mode#Free-Camera-Mode]]
 - Only the _[FOV](#Zooming)_ is reset.
 
-### [[Free-Camera|Camera-Mode#Follow-Mode]] and [[Walk-Through|Camera-Mode#Walk-Through-Mode]]
+### [[Follow Mode|Camera-Mode#Follow-Mode]] and [[Walk-Through Mode|Camera-Mode#Walk-Through-Mode]]
 - Press `\` to save the current camera settings (position offset and rotation) as the default.
   > Each type of vehicle/human (a.k.a. prefab) has its own default camera settings.
+  
 **If No Prefab is Set:**
 - **Position**: Initial position with no offset.
 - **Rotation**: Direction of `Quaternion.zero` in Unity.
@@ -47,5 +48,5 @@ Press and hold `Tab` to toggle cursor visibility (show/hide the cursor).
 
 ## Mouse Button Controls
 - Click `Mouse Secondary` button to switch following target.
-  > while in [[Walk-Through|Camera Mode#Walk-Through Mode]] mode with the _[[manual target switch|Configurations#Manual Target Switch]]_ option enabled.
+  > while in [[Walk-Through|Camera Mode#Walk-Through Mode]] mode with the _manual target switch_ option [Main Panel] enabled.
 - Click `Mouse Middle` button to [reset](#Reset) the camera back to [default setting](#camera-defaults).
