@@ -31,7 +31,7 @@ Press `-` or click the **middle mouse button** to reset the camera to its [defau
   
 **If No Prefab is Set:**
 - **Position**: Initial position with no offset.
-- **Rotation**: Direction of `Quaternion.zero` in Unity.
+- **Rotation**: Horizontally to the front.
 - **Zooming**: Initial _[FOV](#Zooming)_.
 
 **If a Prefab is Set:**
