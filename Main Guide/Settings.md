@@ -25,6 +25,7 @@ You could adjust the vertical offset for ground level and road level.
 
 ## [[Follow|Camera-Mode#Follow-Mode]] Mode Offsets
 > Locate at: _Options Panel > Camera Options > Follow Mode Options_
+
 > The offset settings have the property of accumulation. (_Follow mode universal camera offset_ + _Fixed camera offset for Vehicle/Pedestrian_ + [[Type Offset|Camera-Controls#Camera-Defaults]])
 
 # Settings File Paths
