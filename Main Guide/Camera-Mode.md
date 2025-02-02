@@ -8,10 +8,14 @@ Free-Camera mode allows user to view the city freely from a first-person perspec
 # Follow Mode
 In Follow mode, the camera follows the view of the selected person or vehicle.
 - After clicking on any citizen, tourist, or driving vehicles, click on the camera button at the bottom right of the Info panel to start.
+- Use [[keyboard|Camera-Controls#Movement]] to adjust the camera offset.
+- Move the mouse to [[rotate|Camera-Controls#Rotation]] the camera.
+- Press `\` to save the current camera settings (position offset and rotation) as the [[default|Camera-Controls#Camera-Defaults]].
+  > Each type of vehicle/human has its own default camera settings.
 
 # Walk-Through Mode
-In Walk-Through mode, the camera randomly follows any peoples or vehicles in the city.
+In Walk-Through mode, the camera randomly follows any people or vehicles in the city. Essentially a variation of the [follow mode](#follow-mode).
 - [[Open Main Panel|Settings#Access Main Panel]].
-- Click "Start Walk-Through" to enter Walk-Through mode
-- The camera will follow a random target until the set timer runs out, and it goes on with the next random target.
+- Click "Start Walk-Through" to start.
+- The camera will follow a random target until the _period for each random target_ [Options Panel > Camera Options > Camera Controls] runs out, and it goes on with the next random target.
 - If the _Manual Target Switch_ option is enabled, the target won't switched until the `Mouse Secondary` button is clicked or the target disappears.

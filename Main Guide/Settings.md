@@ -5,26 +5,27 @@ Please notice that some options have tooltips. Hover the mouse over to learn mor
 
 # Access Main Panel
 ## Not using [UUI](https://steamcommunity.com/sharedfiles/filedetails/?id=2966990700)
-There should be a floating camera button in the upper left corner. Click it to open the Main Panel. You can also drag the button to the desired position.
+There should be a floating camera button in the upper left corner. Click it to open the Main Panel.
+
+ You can also drag the button to the desired position.
 ## Using [UUI](https://steamcommunity.com/sharedfiles/filedetails/?id=2966990700)
 Mod will automatically register the button to the UUI panel.
+
 You could also use the shortcut key `Shift + F` to open the Main Panel.
+
+# Options Panel
+Mod Settings, which is located in the Game Options menu.
 
 # Offset Settings
 
-## Global
-### Free-Camera Mode Offsets
-> Locate at: Options Panel > Camera Options > Free-Camera Mode Options
+## [[Free-Camera|Camera-Mode#Free-Camera-Mode]] Mode Offsets
+> Locate at: _Options Panel > Camera Options > Free-Camera Mode Options_
 
 You could adjust the vertical offset for ground level and road level.
 
-### Follow Mode Offsets
-> Locate at: Options Panel > Camera Options > Follow Mode Options
-
-The offset settings have the property of accumulation. (Follow mode universal camera offset + Vehicle/Pedestrian offset + [prefab offset](#Prefab))
-
-## [[Prefab|Camera-Controls#Camera-Defaults]]
-
+## [[Follow|Camera-Mode#Follow-Mode]] Mode Offsets
+> Locate at: _Options Panel > Camera Options > Follow Mode Options_
+> The offset settings have the property of accumulation. (_Follow mode universal camera offset_ + _Fixed camera offset for Vehicle/Pedestrian_ + [[Type Offset|Camera-Controls#Camera-Defaults]])
 
 # Settings File Paths
 - Mod Settings (Settings in Options Panel): `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued.xml`
