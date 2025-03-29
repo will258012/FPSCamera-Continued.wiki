@@ -29,5 +29,11 @@ You could adjust the vertical offset for ground level and road level.
 > The offset settings have the property of accumulation. (_Follow mode universal camera offset_ + _Fixed camera offset for Vehicle/Pedestrian_ + [[Type Offset|Camera-Controls#Camera-Defaults]])
 
 # Settings File Paths
-- Mod Settings (Settings in Options Panel): `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued.xml`
-- Camera Offsets: `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued_Offsets.xml`
+- Mod Settings (Settings in Options Panel): 
+  - Windows: `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued.xml`
+  - Mac: `~/Library/Application Support/Colossal Order/Cities_Skylines/FPSCamera_Continued.xml`
+  - Linux: TBC
+- Camera Offsets:
+  - Windows: `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued_Offsets.xml`
+  - Mac: `~/Library/Application Support/Colossal Order/Cities_Skylines/FPSCamera_Continued_Offsets.xml`
+  - Linux: TBC
