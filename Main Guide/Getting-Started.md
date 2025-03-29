@@ -1,6 +1,12 @@
 # Installation
-[Subscribe to stable version in Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3198388677)
-> The description in the workshop contains the basic things you should know.
-
-[Download local version](https://github.com/will258012/FPSCamera-Continued/releases)
-
+## Steam
+[Subscribe to stable version in the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3198388677)
+> The description in the workshop item contains the basic things you should know.
+## Local (Non-Steam)
+[Download the latest version](https://github.com/will258012/FPSCamera-Continued/releases/latest)
+### Paths:
+- General: `(Game Installation Path)\Files\Mods\`
+- Windows: `%LocalAppData%\Colossal Order\Cities_Skylines\Addons\Mods\`
+- MacOS: `~/Library/Application Support/Colossal Order/Cities_Skylines/Addons/Mods/`
+- Linux: TBC
+> You need to create a new dedicated folder for extracting.
