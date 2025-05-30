@@ -25,8 +25,8 @@ The demand for bug fixes has significantly increased. We’ve received many comp
 
 ## New Features
 While we continue to focus on fixing issues with v3, there have also been some new features introduced:
-- **v3.0.1** - Added support for _[TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=3007903394)_.
-- **v3.0.4** - Path and track detection.
+- **v3.0.1** - Added support for _[Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=3007903394)_.
+- **v3.0.4** - Path and track collisions in Free-Camera mode.
 - **v3.0.9** - Released the second plugin, _[IOperateIt Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=3371685709)_.
 - **v3.1.0** - Added v2 settings import and FPSCamera API (for plugins to detect the main mod’s status).
 
