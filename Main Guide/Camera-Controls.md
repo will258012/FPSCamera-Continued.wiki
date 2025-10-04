@@ -1,7 +1,10 @@
 # General
-- Press <kbd>`</kbd> to enable [[Free-Camera|Camera Mode#Free-Camera Mode]] mode.
-- Press <kbd>`</kbd> or <kbd>ESC</kbd> to disable camera in any mode.
+- Press <kbd>`</kbd> to activate [[Free-Camera|Camera Mode#Free-Camera Mode]] mode.
+- Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to activate [[Free-Camera|Camera Mode#Walk-Through Mode]] mode.
+> These hotkeys are also functional while in FPS Camera. You can also bind keys for the vanilla free camera and cinematic camera for quick switching.
 
+- Press the hotkey of the **current mode** again to exit (e.g., if in Free-Camera mode, press <kbd>`</kbd> again will disable the camera).
+- Alternatively, press <kbd>ESC</kbd> to exit from **any camera mode**.
 
 # Movement
 - Press <kbd>W</kbd> [_Forward_] /<kbd>A</kbd> [_Left_] / <kbd>S</kbd> [_Backward_] / <kbd>D</kbd> [_Right_] keys to move horizontally.
@@ -22,6 +25,12 @@ Use **scroll wheel** to zoom in/out.
 # Reset
 Press <kbd>-</kbd> or click the <kbd>Mouse Middle</kbd> button to reset the camera to its [default setting](#camera-defaults).
 
+# Info Panel
+The Info Panel is a UI element at the top of the screen that persistently displays the current speed and geographic location, along with supplementary details about a target when one is actively followed.
+
+- Press <kbd>Ctrl</kbd> + <kbd>I</kbd> to toggle the panel's visibility.
+- The panel's appearance, including its default state, scaling, and speed unit, can be customized in [Options Panel > General Options].
+
 # Camera Defaults
 ## [[Free-Camera|Camera-Mode#Free-Camera-Mode]] Mode
 - Only the _[FOV](#Zooming)_ is reset.
@@ -30,12 +39,12 @@ Press <kbd>-</kbd> or click the <kbd>Mouse Middle</kbd> button to reset the came
 - Press <kbd>\\</kbd> to save the current camera settings (position offset and rotation) as the type setting.
   > Each type of vehicle/human has its own type setting.
   
-**If No Type setting is Set:**
+**If No Type Setting is set:**
 - **Position**: Initial position with no offset.
 - **Rotation**: Horizontally to the front.
 - **Zooming**: Initial _[FOV](#Zooming)_.
 
-**If a Type setting is Set:**
+**If a Type Setting is set:**
 - **Position**: Initial position with the offset defined in the type setting.
 - **Rotation**: Direction specified in the type setting.
 - **Zooming**: Initial _[FOV](#Zooming)_.

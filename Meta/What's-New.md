@@ -7,7 +7,7 @@ In addition to bug fixes, we also introduced some new features:
 - **v2.3.1** - Added support for _[Toggle It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1764637396)_.
 - **v2.3.3** - Released the first plugin, _[Train Display - Updated](https://steamcommunity.com/sharedfiles/filedetails/?id=3233229958)_.
 - **v2.4.0** - LOD optimization, improvements to the Info Panel, added rocket support.
-- **v2.4.1** - Shadow distance optimization, added UUI support.
+- **v2.4.1** - Shadow distance optimization, added _[UnifiedUI](https://steamcommunity.com/sharedfiles/filedetails/?id=2966990700) support.
 
 > For detailed information, please refer to each version's [release notes](https://github.com/will258012/FPSCamera-Continued/releases).
 
@@ -29,6 +29,7 @@ While we continue to focus on fixing issues with v3, there have also been some n
 - **v3.0.4** - Path and track collisions in Free-Camera mode.
 - **v3.0.9** - Released the second plugin, _[IOperateIt Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=3371685709)_.
 - **v3.1.0** - Added v2 settings import and FPSCamera API (for plugins to detect the main mod’s status).
+- **v3.1.5** - Added support for _[ACME](https://steamcommunity.com/sharedfiles/filedetails/?id=2778750497)_.
 
 ### Framework
 Starting with v3, we’ve adopted _[AlgernonCommons](https://github.com/algernon-A/AlgernonCommons)_ as the mod’s framework.
