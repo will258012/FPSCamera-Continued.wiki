@@ -1,6 +1,6 @@
 # General
 - Press <kbd>`</kbd> to activate [[Free-Camera|Camera Mode#Free-Camera Mode]] mode.
-- Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to activate [[Free-Camera|Camera Mode#Walk-Through Mode]] mode.
+- Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to activate [[Walk-Through|Camera Mode#Walk-Through Mode]] mode.
 > These hotkeys are also functional while in FPS Camera. You can also bind keys for the vanilla free camera and cinematic camera for quick switching.
 
 - Press the hotkey of the **current mode** again to exit (e.g., if in Free-Camera mode, press <kbd>`</kbd> again will disable the camera).
