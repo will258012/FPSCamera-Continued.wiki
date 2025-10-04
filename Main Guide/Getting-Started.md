@@ -8,5 +8,5 @@
 - General: `(Game Installation Path)\Files\Mods\`
 - Windows: `%LocalAppData%\Colossal Order\Cities_Skylines\Addons\Mods\`
 - MacOS: `~/Library/Application Support/Colossal Order/Cities_Skylines/Addons/Mods/`
-- Linux: TBC
-> You need to create a new dedicated folder for extracting.
+- Linux: `~/.local/share/Colossal Order/Cities_Skylines/Addons/Mods/`
+> You need to create a new, dedicated folder (e.g. 'FPSCamera') for extracting and the mod to load.

@@ -8,7 +8,7 @@ Please notice that some options have tooltips. Hover the mouse over to learn mor
 There should be a floating "Camera" button in the upper left corner. Drag it to change its position. Click it to open the Main Panel.
 
  You can also drag the button to the desired position.
-## Using [UUI](https://steamcommunity.com/sharedfiles/filedetails/?id=2966990700)
+## Using UUI
 Mod will automatically register the button to the UUI panel.
 
 You can also use the shortcut key <kbd>Shift</kbd> + <kbd>F</kbd> to open the Main Panel.
@@ -32,8 +32,8 @@ You can adjust the vertical offset for ground level and road level.
 - Mod Settings (Settings in Options Panel): 
   - Windows: `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued.xml`
   - Mac: `~/Library/Application Support/Colossal Order/Cities_Skylines/FPSCamera_Continued.xml`
-  - Linux: TBC
+  - Linux: `~/.local/share/Colossal Order/Cities_Skylines/FPSCamera_Continued.xml`
 - Camera Offsets:
   - Windows: `%LocalAppdata%\Colossal Order\Cities_Skylines\FPSCamera_Continued_Offsets.xml`
   - Mac: `~/Library/Application Support/Colossal Order/Cities_Skylines/FPSCamera_Continued_Offsets.xml`
-  - Linux: TBC
+  - Linux: `~/.local/share/Colossal Order/Cities_Skylines/FPSCamera_Continued_Offsets.xml`
