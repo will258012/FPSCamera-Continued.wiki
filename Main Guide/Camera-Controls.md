@@ -9,7 +9,7 @@
 # Movement
 - Press <kbd>W</kbd> [_Forward_] /<kbd>A</kbd> [_Left_] / <kbd>S</kbd> [_Backward_] / <kbd>D</kbd> [_Right_] keys to move horizontally.
 - Press <kbd>PgUp</kbd>  [_Up_] / <kbd>PgDn</kbd> [_Down_] to move vertically.
-- Hold down <kbd>CapsLock</kbd> to speed up the movement.
+- Hold down <kbd>Left Shift</kbd> to speed up the movement.
 
 > - In [[Free-Camera|Camera Mode#Free-Camera Mode]] mode, these controls change the position of the camera.
 > - In [[Follow|Camera Mode#Follow Mode]] and [[Walk-Through|Camera Mode#Walk-Through Mode]] mode, these controls change the offset of the target view.
@@ -50,7 +50,7 @@ The Info Panel is a UI element at the top of the screen that persistently displa
 - **Zooming**: Initial _[FOV](#Zooming)_.
 
 # Cursor Visibility
-Press and hold <kbd>Tab</kbd> to toggle cursor visibility (show/hide the cursor).
+Press and hold <kbd>Left Alt</kbd> to toggle cursor visibility (show/hide the cursor).
 - **hidden**: rotate camera
 - **shown**: interact with UI
 
